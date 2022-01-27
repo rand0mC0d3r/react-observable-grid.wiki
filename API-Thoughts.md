@@ -27,3 +27,11 @@ Welcome to the react-observable-grid wiki!
 	</>}</HeadlessActionButtons>
 </GridProvider>
 ```
+
+
+Debugging
+
+```
+<UtilsDebugging>{items => <div>{JSON.stringify(items)}</div>}</UtilsDebugging>
+
+```
